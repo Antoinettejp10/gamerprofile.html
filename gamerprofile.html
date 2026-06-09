@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Gamer Profile</title>
+        <style>
+            body {
+                background-color: rgb(42, 55, 72);
+            }
+            h1{
+                text-align: center;
+                color:rgb(46, 237, 218);
+            }
+            form {
+                background-color: rgb(23, 23, 26);
+                color:white;
+                max-width:650px;
+                margin:auto;
+                padding:20px;
+                border-radius:15px;
+                margin-top:40px;
+                box-shadow:20px 40px 70px rgba(73, 191, 255, 0.713);
+            }
+            label {
+                display:block;
+                margin-bottom:15px;
+            }
+            input, select, textarea {
+                width:100%;
+                border-radius:15px;
+                padding-bottom:5px;
+                padding-top:5px;
+            }
+            .submit {
+                border-radius:15px;
+                padding:6px;
+                background-color: rgb(70, 227, 224);
+                width:100%;
+            }
+        </style>
+    </head>
+    <body>
+        <form>
+        <h1> Create your own Gamer Profile!</h1>
+        <label>
+            🎮 Gamer Tag:
+            <input type="text" id="name" placeholder="Enter your Gamer Tag">
+        </label>
+        <label>
+            👶 Age:
+            <input type="number" id="age" placeholder="Enter your age">
+        </label>
+        <label>
+            💻 Gaming Platform:
+            <select id="platform">
+                <option>PC</option>
+                <option> PlayStation</option>
+                <option>Xbox</option>
+                <option>Mobile</option>
+            </select>
+        </label>
+        <label>
+            💚 Favorite Game:
+            <input type="text" id="favgame" placeholder="e.g. Minecraft, Roblox, Fortnite">
+        </label>
+        <label>
+            🏁 Favorite Game Genre: 
+            <select id="favtype">
+                <option> Horror</option>
+                <option> Adventure</option>
+                <option> Puzzles</option>
+                <option> Action</option>
+            </select>                                                                                                                                                                                            
+        </label>
+        <label>
+            🏆Skill level:
+            <select id="level">
+                <option> Beginner</option>
+                <option>Intermediate</option>
+                <option> Pro</option>
+                <option> Legend</option>
+            </select>
+        </label>
+        <label>
+            🎧 Gaming Gear:
+            <input type="text" id="gear" placeholder="headset, mouse, controller">
+        </label>
+        <label>
+            📩 Gamer Message:
+            <textarea id="gamermes" placeholder="Gaming is life!"></textarea>
+        </label>
+        <button onclick="submitform()" class="submit"> Submit Form</button>
+        </form>
+        <script>
+            function submitform(){
+               let name=document.getElementById("name").value;
+               let age=document.getElementById("age").value;
+               let platform=document.getElementById("platform").value;
+               let favgame=document.getElementById("favgame").value;
+               let favtype=document.getElementById("favtype").value;
+               let level=document.getElementById("level").value;
+               let gear=document.getElementById("gear").value;
+               let gamermes=document.getElementById("gamermes").value;
+               alert("Form Submitted Successfully"+"\n\n"+"Name: "+ name +"\n"+"Age: "+ age +"\n"+
+               "Gaming Platform: "+ platform +"\n"+"Favorite Game: "+ favgame +"\n"+
+               "Favorite Game Genre: "+ favtype +"\n"+"Skill level: "+ level +"\n"+"Gaming Gear: "+ gear +"\n"+"Gamer Message: "+ gamermes);
+            };
+        </script>
+    </body>
+</html>
